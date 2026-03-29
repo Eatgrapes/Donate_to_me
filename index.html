@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html class="mdui-theme-dark" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sponsor Me - Support My Work</title>
+  <link rel="stylesheet" href="https://unpkg.com/mdui@2/mdui.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script src="https://unpkg.com/mdui@2/mdui.global.js"></script>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: rgb(var(--mdui-color-background));
+      font-family: Roboto, Arial, sans-serif;
+    }
+    .main-card {
+      width: 90%;
+      max-width: 450px;
+      padding: 32px;
+      border-radius: 28px;
+    }
+    .header-content {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .warning-panel {
+      background-color: rgb(var(--mdui-color-error-container));
+      color: rgb(var(--mdui-color-on-error-container));
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .warning-icon {
+      color: rgb(var(--mdui-color-error));
+    }
+    .payment-tab-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 24px;
+    }
+    .qr-image {
+      width: 220px;
+      height: 220px;
+      border-radius: 20px;
+      object-fit: contain;
+      margin-bottom: 16px;
+      background-color: rgba(255, 255, 255, 0.05);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+    .payment-instruction {
+      font-size: 14px;
+      color: rgb(var(--mdui-color-on-surface-variant));
+    }
+  </style>
+</head>
+<body>
+
+<mdui-card class="main-card" variant="elevated">
+  <div class="header-content">
+    <h1 class="mdui-typo-display-small" style="margin: 0 0 8px 0;">Support My Work</h1>
+    <p class="mdui-typo-body-large" style="color: rgb(var(--mdui-color-on-surface-variant)); margin: 0;">If you are interested in my projects, you can support me by donating.</p>
+  </div>
+
+  <div class="warning-panel mdui-typo-body-medium">
+    <mdui-icon name="warning" class="warning-icon"></mdui-icon>
+    <span>
+      Minors are advised not to sponsor. Your support in spirit is already greatly appreciated!
+    </span>
+  </div>
+
+  <mdui-tabs value="alipay" variant="primary">
+    <mdui-tab value="alipay">Alipay</mdui-tab>
+    <mdui-tab value="wechat">WeChat</mdui-tab>
+
+    <mdui-tab-panel slot="panel" value="alipay">
+      <div class="payment-tab-panel">
+        <img src="Images/Alipay.jpg" alt="Alipay QR Code" class="qr-image">
+        <p class="payment-instruction">Scan this QR code with Alipay to donate.</p>
+      </div>
+    </mdui-tab-panel>
+
+    <mdui-tab-panel slot="panel" value="wechat">
+      <div class="payment-tab-panel">
+        <img src="Images/WeChat.png" alt="WeChat Pay QR Code" class="qr-image">
+        <p class="payment-instruction">Scan this QR code with WeChat to donate.</p>
+      </div>
+    </mdui-tab-panel>
+  </mdui-tabs>
+</mdui-card>
+
+</body>
+</html>
