@@ -1,100 +1,89 @@
-<!DOCTYPE html>
-<html class="mdui-theme-dark" lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sponsor Me - Support My Work</title>
-  <link rel="stylesheet" href="https://unpkg.com/mdui@2/mdui.css">
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <script src="https://unpkg.com/mdui@2/mdui.global.js"></script>
-  <style>
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-      background-color: rgb(var(--mdui-color-background));
-      font-family: Roboto, Arial, sans-serif;
-    }
-    .main-card {
-      width: 90%;
-      max-width: 450px;
-      padding: 32px;
-      border-radius: 28px;
-    }
-    .header-content {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-    .warning-panel {
-      background-color: rgb(var(--mdui-color-error-container));
-      color: rgb(var(--mdui-color-on-error-container));
-      border-radius: 16px;
-      padding: 16px;
-      margin-bottom: 32px;
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-    .warning-icon {
-      color: rgb(var(--mdui-color-error));
-    }
-    .payment-tab-panel {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding-top: 24px;
-    }
-    .qr-image {
-      width: 220px;
-      height: 220px;
-      border-radius: 20px;
-      object-fit: contain;
-      margin-bottom: 16px;
-      background-color: rgba(255, 255, 255, 0.05);
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
-    }
-    .payment-instruction {
-      font-size: 14px;
-      color: rgb(var(--mdui-color-on-surface-variant));
-    }
-  </style>
-</head>
-<body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141218" />
+    <meta name="description" content="Enjoy my projects? Support Eatgrapes with a little donation through Alipay or WeChat. Every bit of support is appreciated." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Support my work · Eatgrapes</title>
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" /></symbol>
+        <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></symbol>
+        <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 11v5m0-9h.01" /></symbol>
+        <symbol id="icon-scan" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M3 12h18" /></symbol>
+      </defs>
+    </svg>
 
-<mdui-card class="main-card" variant="elevated">
-  <div class="header-content">
-    <h1 class="mdui-typo-display-small" style="margin: 0 0 8px 0;">Support My Work</h1>
-    <p class="mdui-typo-body-large" style="color: rgb(var(--mdui-color-on-surface-variant)); margin: 0;">If you are interested in my projects, you can support me by donating.</p>
-  </div>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="https://eatgrapes.github.io/" aria-label="Eatgrapes, home">
+          <img src="https://avatars.githubusercontent.com/Eatgrapes" alt="" width="44" height="44" />
+          <span>Eatgrapes</span>
+        </a>
+        <span class="nav-label">Support</span>
+        <a class="projects-link" href="https://eatgrapes.github.io/">
+          <span>Back to home</span>
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg>
+        </a>
+      </header>
 
-  <div class="warning-panel mdui-typo-body-medium">
-    <mdui-icon name="warning" class="warning-icon"></mdui-icon>
-    <span>
-      Minors are advised not to sponsor. Your support in spirit is already greatly appreciated!
-    </span>
-  </div>
+      <main class="main-layout">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg>A little support goes a long way</div>
+          <h1 id="hero-title"><span>Support</span><span class="accent-text">my work.</span></h1>
+          <p class="hero-description">If you enjoy my projects, you can help me keep creating.<br class="desktop-break" /> Every little bit of support is appreciated.</p>
+          <a class="hero-projects" href="https://eatgrapes.github.io/#projects">Explore my projects<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+          <div class="hero-signoff"><span>Made with care. Supported by you.</span></div>
+        </section>
 
-  <mdui-tabs value="alipay" variant="primary">
-    <mdui-tab value="alipay">Alipay</mdui-tab>
-    <mdui-tab value="wechat">WeChat</mdui-tab>
+        <section class="donation-card" aria-labelledby="donation-title">
+          <div class="card-heading">
+            <div><p class="section-label">Thank you for your support</p><h2 id="donation-title">Say thanks, your way.</h2></div>
+            <div class="heart-badge"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg></div>
+          </div>
+          <p class="card-description">Choose your preferred way to say thanks.</p>
 
-    <mdui-tab-panel slot="panel" value="alipay">
-      <div class="payment-tab-panel">
-        <img src="Images/Alipay.jpg" alt="Alipay QR Code" class="qr-image">
-        <p class="payment-instruction">Scan this QR code with Alipay to donate.</p>
-      </div>
-    </mdui-tab-panel>
+          <div class="payment-tabs" role="tablist" aria-label="Payment method">
+            <button id="tab-alipay" class="payment-tab" type="button" role="tab" aria-selected="true" aria-controls="payment-panel" data-payment="alipay">
+              <span>Alipay</span>
+            </button>
+            <button id="tab-wechat" class="payment-tab" type="button" role="tab" aria-selected="false" aria-controls="payment-panel" tabindex="-1" data-payment="wechat">
+              <span>WeChat</span>
+            </button>
+          </div>
 
-    <mdui-tab-panel slot="panel" value="wechat">
-      <div class="payment-tab-panel">
-        <img src="Images/WeChat.png" alt="WeChat Pay QR Code" class="qr-image">
-        <p class="payment-instruction">Scan this QR code with WeChat to donate.</p>
-      </div>
-    </mdui-tab-panel>
-  </mdui-tabs>
-</mdui-card>
+          <div id="payment-panel" class="payment-panel" role="tabpanel" aria-labelledby="tab-alipay" tabindex="0">
+            <div class="qr-area">
+              <span class="qr-corner top-left" aria-hidden="true"></span><span class="qr-corner top-right" aria-hidden="true"></span>
+              <span class="qr-corner bottom-left" aria-hidden="true"></span><span class="qr-corner bottom-right" aria-hidden="true"></span>
+              <div class="qr-paper"><img id="qr-image" src="/Images/Alipay.jpg" alt="Alipay donation QR code" width="750" height="719" decoding="async" /></div>
+            </div>
+            <p class="scan-instruction"><svg class="icon" aria-hidden="true"><use href="#icon-scan" /></svg><span id="scan-label" aria-live="polite">Scan with Alipay</span></p>
+            <p class="amount-note">Any amount. Always appreciated.</p>
+          </div>
 
-</body>
+          <div class="payment-actions">
+            <a id="save-qr" class="button button-filled" href="/Images/Alipay.jpg" download="Eatgrapes-Alipay.jpg"><svg class="icon" aria-hidden="true"><use href="#icon-download" /></svg>Save QR code</a>
+          </div>
+          <div class="card-thanks"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg>Thank you for being here.</div>
+        </section>
+
+        <section class="community" aria-label="A friendly reminder">
+          <aside class="friendly-note" aria-labelledby="note-title">
+            <svg class="icon" aria-hidden="true"><use href="#icon-info" /></svg>
+            <div><h2 id="note-title">A friendly reminder</h2><p>Minors are advised not to sponsor. Your support in spirit is already greatly appreciated!</p></div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>Made with care by Eatgrapes.</span><span class="footer-credit">Every bit of support means a lot.<svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg></span></footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>
